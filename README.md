@@ -1,4 +1,4 @@
-# Desktop Doodle 0.7
+# Desktop Doodle 0.7 🎨🖌️
 
 Desktop Doodle 0.7 is the biggest update yet. This version introduces Slide Tables, Generative Art, L-System Trees, and Video/GIF Clips, alongside major stability, performance, and memory management improvements. The app is now more robust than ever, with deep fixes for high-DPI displays, memory leaks, and canvas scaling.
 
