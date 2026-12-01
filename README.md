@@ -48,7 +48,7 @@ Figure 7: A snapshot of the app: Desktop Doodle, version 0.6, while showing the 
 </td>
 <td>
 <img src="Media/ver-0-7.jpg" alt="A snapshot of the app: Desktop Doodle, version 0.7" width="400"/>
-Figure 7: A snapshot of the app: Desktop Doodle, version 0.7, while showing the new Blend method.
+Figure 7: A snapshot of the app: Desktop Doodle, version 0.7, while showing the Art and table tools.
 </td>
 </tr>
 </table>
