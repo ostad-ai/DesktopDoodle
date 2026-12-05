@@ -1,8 +1,8 @@
-# Desktop Doodle 0.7 🎨🖌️
+# Desktop Doodle 0.7.2 🎨🖌️
 
-Desktop Doodle 0.7 is the biggest update yet. This version introduces Slide Tables, Generative Art, L-System Trees, and Video/GIF Clips, alongside major stability, performance, and memory management improvements. The app is now more robust than ever, with deep fixes for high-DPI displays, memory leaks, and canvas scaling.
+Desktop Doodle 0.7.2 is a massive update, combining the huge features introduced in 0.7 (Slide Tables, Generative Art, L-System Trees, and Video/GIF Clips) with brand-new canvas rotation tools, EXIF image support, and deep stability fixes. The app is now more robust than ever, with perfect high-DPI scaling and zero memory leaks.
 
-If you have an older version of the app, update it to the latest version 0.7.
+If you have an older version of the app, update it to the latest version 0.7.2.
 
 Desktop Doodle is a lightweight, offline, always-on-top sketchpad for Windows — it floats above your work and stays out of your way.
 
@@ -48,14 +48,27 @@ Figure 7: A snapshot of the app: Desktop Doodle, version 0.6, while showing the 
 </td>
 <td>
 <img src="Media/ver-0-7.jpg" alt="A snapshot of the app: Desktop Doodle, version 0.7" width="400"/>
-Figure 7: A snapshot of the app: Desktop Doodle, version 0.7, while showing the Art and table tools.
+Figure 8: A snapshot of the app: Desktop Doodle, version 0.7, while showing the Art and table tools.
 </td>
 </tr>
 </table>
 
 ---
 
-## 🎉 What's New in Desktop Doodle 0.7
+## 🎉 What's New in Desktop Doodle 0.7.2
+
+### New Features
+- Rotate 90 Degrees — You can now rotate the entire canvas 90 degrees clockwise or counter-clockwise. Tables, text boxes, and clips rotate along with the canvas perfectly.
+- EXIF Auto-Fix — Images from phones and cameras that have EXIF orientation tags (like portrait photos) are now loaded and displayed in the correct orientation automatically.
+
+### Improvements and Bug Fixes
+- Save Prompt Fix — Fixed a bug where rotating the canvas did not mark the project as modified, causing the app to skip the "Save changes before closing?" prompt.
+- Text Export Fix — Fixed a bug where the very last line of a text box (if no "Enter" was pressed) would get cut off when exporting to PNG or JPEG.
+- MP4 and GIF Stability — Fixed an issue where inserting large MP4 files or GIFs would cause the app to hang on the "Loading clip" status. Frames are now scaled down intelligently and have a timeout limit.
+- Layout Scroll Fixes — Fixed a bug where the grey canvas margins would disappear or scrollbars would appear incorrectly after rotating the canvas.
+- UI and Documentation — Updated the User Guide and About dialogs to reflect the new features.
+
+## 🎉 What's New in Desktop Doodle 0.7.0
 
 ### New Features
 - Slide Tables — Insert tables manually or load them from a CSV file. Includes 7 beautiful styles (Classic, Modern Dark, Zebra, Sunset, Ocean, Colorful, Minimal).
@@ -209,10 +222,9 @@ Figure 7: A snapshot of the app: Desktop Doodle, version 0.7, while showing the 
 
 ## 📥 Download
 
-Get the latest version of Desktop Doodle from the [Releases page](https://github.com/ostad-ai/DesktopDoodle/releases).
+Get the latest version of Desktop Doodle from the Releases page.
 
-- **Latest:** [v0.7](https://github.com/ostad-ai/DesktopDoodle/releases/tag/0.7)
-
+- Latest: ![v0.7.2] (https://github.com/ostad-ai/DesktopDoodle/releases/tag/v0.7.2)
 - File: DesktopDoodle.exe (single-file, self-contained, no installation required)
 
 Just download and run. No installer, no dependencies, no admin rights needed.
