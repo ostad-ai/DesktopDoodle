@@ -224,7 +224,7 @@ Figure 8: A snapshot of the app: Desktop Doodle, version 0.7, while showing the 
 
 Get the latest version of Desktop Doodle from the Releases page.
 
-- Latest: [v0.7.2] (https://github.com/ostad-ai/DesktopDoodle/releases/tag/v0.7.2)
+- Latest: [v0.7.2](https://github.com/ostad-ai/DesktopDoodle/releases/tag/v0.7.2)
 - File: DesktopDoodle.exe (single-file, self-contained, no installation required)
 
 Just download and run. No installer, no dependencies, no admin rights needed.
